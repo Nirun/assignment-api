@@ -1,0 +1,35 @@
+[
+  {
+    "campaign_id": 1,
+    "name": "Summer Sale 2024",
+    "slug": "summer-sale-2024",
+    "tags": ["sale", "summer", "discount"],
+    "customer_segment_id": 1,
+    "active": true,
+    "start_date": "2024-06-01",
+    "end_date": "2024-08-31",
+    "campaign_content": "Get ready for the hottest deals of the summer! Enjoy up to 50% off on selected items. Don't miss out on this amazing opportunity to save big on your favorite products."
+  },
+  {
+    "campaign_id": 2,
+    "name": "Black Friday Special",
+    "slug": "black-friday-special",
+    "tags": ["black-friday", "special", "mega-sale"],
+    "customer_segment_id": 2,
+    "active": false,
+    "start_date": "2024-11-29",
+    "end_date": "2024-11-29",
+    "campaign_content": "Black Friday is here! Massive discounts on electronics, fashion, and home goods. Limited time offers with savings up to 70% off. Shop now before it's too late!"
+  },
+  {
+    "campaign_id": 3,
+    "name": "New Year Promotion",
+    "slug": "new-year-promotion",
+    "tags": ["new-year", "promotion", "2025"],
+    "customer_segment_id": 1,
+    "active": true,
+    "start_date": "2024-12-31",
+    "end_date": "2025-01-15",
+    "campaign_content": "Start the new year with amazing deals! Special promotions on health & wellness products, fitness equipment, and self-improvement books. New year, new you, new savings!"
+  }
+]
