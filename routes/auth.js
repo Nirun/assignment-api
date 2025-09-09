@@ -37,22 +37,25 @@ const router = express.Router();
  */
 router.post('/login', async (req, res) => {
   try {
-    const { username, password } = req.body;
+    const { username, email, password } = req.body;
 
-    if (!username || !password) {
+    // Accept either username or email
+    const loginField = username || email;
+
+    if (!loginField || !password) {
       return res.status(400).json({
         error: 'Missing credentials',
-        message: 'Username and password are required'
+        message: 'Username/email and password are required'
       });
     }
 
     const users = loadUsers();
-    const user = users.find(u => u.username === username);
+    const user = users.find(u => u.username === loginField || u.email === loginField);
 
     if (!user) {
       return res.status(401).json({
         error: 'Invalid credentials',
-        message: 'Username or password is incorrect'
+        message: 'Username/email or password is incorrect'
       });
     }
 
@@ -62,7 +65,7 @@ router.post('/login', async (req, res) => {
     if (!isValidPassword) {
       return res.status(401).json({
         error: 'Invalid credentials',
-        message: 'Username or password is incorrect'
+        message: 'Username/email or password is incorrect'
       });
     }
 
